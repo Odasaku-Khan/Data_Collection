@@ -1,0 +1,14 @@
+{
+    "dataset_name": "USGS Earthquake Data",
+    "source": "USGS Earthquake API",
+    "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.geojson",
+    "collection_date_utc": "2026-11-28T04:41:48.150741+00:00",
+    "total_records": 300,
+    "total_columns": 12,
+    "storage_formats": [
+        "Parquet",
+        "SQLite"
+    ],
+    "database_library": "SQLAlchemy",
+    "description": "Earthquake events with magnitude, depth, location, time and review status."
+}

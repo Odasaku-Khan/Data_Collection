@@ -1,0 +1,13 @@
+Column,Data type,Description,Example,Missing allowed
+id,str,Unique earthquake identifier,nc75470526,No
+magnitude,float64,Earthquake magnitude,0.31,No
+place,str,Location description,"10 km NW of The Geysers, CA",No
+time_ms,int64,Unix timestamp in milliseconds,1795840737420,No
+status,str,Automatic or reviewed status,automatic,No
+event_type,str,Type of seismic event,earthquake,No
+longitude,float64,Longitude in degrees,-122.84700012207,No
+latitude,float64,Latitude in degrees,38.8381652832031,No
+depth_km,float64,Earthquake depth in kilometers,3.28999996185303,No
+event_time,"datetime64[us, UTC]",Event timestamp in UTC,2026-11-28 04:38:57.420000+00:00,No
+magnitude_group,str,Below M3 or M3+,Below M3,No
+event_date,str,Calendar date of earthquake,2026-11-28,No
